@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "activeProfile": "xiaoling",
+  "embedMode": "sdk",
+  "h5AppUrl": "",
+  "sdk_base_url": "https://virtual-human-1251316161.cos.ap-beijing.myqcloud.com/ivh_sdk/api_h5/demo/",
+  "virtualmanProjectId": "a1daa02a6e52471d86debc982141850d",
+  "sign": "GPLHfuwo5VrDTAnfQHpJoE+9p7JWKGLFRPoNmbmTgWFHO31KTy2Udg6vmt+aQWdxMzNpaoSQiXDtsTR80vQjAsJLiTH3+IVjGvSd0ohNeSsntRPKFfoKXF/OhbewrUPXsc2+oAyNd2QhHh5oSw5JwA==",
+  "autoMarquee": "0",
+  "isShowSubtitle": "1",
+  "subtitleOrigins": "1,2,4",
+  "isOpenAI": "false",
+  "virtualmanTypeV2": "real_man_2d",
+  "alphaChannelEnable": "0",
+  "assetVirtualmanKey": "",
+  "displayScale": "1.18",
+  "displayOffsetY": "0",
+  "volume": "1",
+  "greeting": "欢迎来到灵山胜境，我是您的 AI 导游小灵。"
+}

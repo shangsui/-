@@ -1,0 +1,6 @@
+Flask>=3.0,<4
+flask-cors>=4.0,<7
+requests>=2.31,<3
+gunicorn>=22,<24
+pandas>=2.0,<3
+numpy>=1.24,<3

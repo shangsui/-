@@ -1,0 +1,82 @@
+{
+  "current_character": "zen_monk",
+  "current_voice": "zh-CN-YunyangNeural",
+  "greeting": "🏔️ 欢迎来到灵山胜境！我是您的AI导游「小灵」✨",
+  "characters": {
+    "female_guide": {
+      "badge": "🌸 灵山导游",
+      "desc": "温柔女导游",
+      "gender": "female",
+      "hair_style": "long",
+      "has_hairpin": true,
+      "name": "灵悦",
+      "theme": {
+        "accent": "#d4a853",
+        "badge_text": "rgba(255,255,255,0.7)",
+        "bg_bottom": "#39110c",
+        "bg_top": "#601c15",
+        "blush": "rgba(255,130,150,0.35)",
+        "clothing": "#c0392b",
+        "collar": "#df9586",
+        "hair": "#1a0a0a",
+        "mouth": "#d44a6a",
+        "primary": "#c0392b",
+        "secondary": "#86271e",
+        "skin": "#fef0e0",
+        "skin_shadow": "#d7ccbe"
+      }
+    },
+    "male_guide": {
+      "badge": "🏔️ 灵山导游",
+      "desc": "阳光男导游",
+      "gender": "male",
+      "hair_style": "short",
+      "has_hairpin": true,
+      "name": "小灵",
+      "theme": {
+        "accent": "#d4a853",
+        "badge_text": "rgba(255,255,255,0.7)",
+        "bg_bottom": "#0d1c29",
+        "bg_top": "#162f45",
+        "blush": "rgba(255,130,150,0.35)",
+        "clothing": "#2c5f8a",
+        "collar": "#94a4b0",
+        "hair": "#3a2a1a",
+        "mouth": "#c44a4a",
+        "primary": "#2c5f8a",
+        "secondary": "#1e4260",
+        "skin": "#fce8d5",
+        "skin_shadow": "#d6c5b5"
+      }
+    },
+    "zen_monk": {
+      "badge": "📿 灵山禅修",
+      "desc": "禅意僧人",
+      "gender": "monk",
+      "hair_style": "none",
+      "has_hairpin": false,
+      "name": "禅心",
+      "theme": {
+        "accent": "#d4a853",
+        "badge_text": "rgba(255,255,255,0.7)",
+        "bg_bottom": "#291405",
+        "bg_top": "#452209",
+        "blush": "rgba(255,130,150,0.35)",
+        "clothing": "#cc6600",
+        "collar": "#e1a66a",
+        "hair": "#000000",
+        "mouth": "#c45a3a",
+        "primary": "#8b4513",
+        "secondary": "#61300d",
+        "skin": "#f5e6d3",
+        "skin_shadow": "#d0c3b3"
+      }
+    }
+  },
+  "voices": {
+    "zh-CN-XiaoxiaoNeural": "晓晓(女-温柔)",
+    "zh-CN-XiaoyiNeural": "晓依(女-亲切)",
+    "zh-CN-YunxiNeural": "云希(男-活泼)",
+    "zh-CN-YunyangNeural": "云扬(男-专业)"
+  }
+}

@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: lingshan-ai-guide
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn A:app --bind 0.0.0.0:$PORT --workers 2 --threads 4 --timeout 180
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: FLASK_DEBUG
+        value: "0"
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: FLASK_SECRET_KEY
+        sync: false
+      - key: QIANFAN_APP_ID
+        sync: false
+      - key: QIANFAN_TOKEN
+        sync: false

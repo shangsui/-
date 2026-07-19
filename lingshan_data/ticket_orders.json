@@ -1,0 +1,36 @@
+[
+  {
+    "id": "LS202607102352476066",
+    "uid": "阿巴",
+    "user_name": "阿巴",
+    "ticket_type": "half",
+    "ticket_name": "优待票",
+    "unit_price": 105,
+    "quantity": 2,
+    "amount": 210,
+    "visit_date": "2026-07-16",
+    "visitor_name": "阿巴",
+    "phone": "12345678901",
+    "remark": "大学生",
+    "status": "已核销",
+    "time": "2026-07-10 23:52",
+    "update_time": "2026-07-10 23:53"
+  },
+  {
+    "id": "LS202607172238136420",
+    "uid": "123456",
+    "user_name": "123456",
+    "ticket_type": "half",
+    "ticket_name": "优待票",
+    "unit_price": 105,
+    "quantity": 4,
+    "amount": 420,
+    "visit_date": "2026-07-17",
+    "visitor_name": "123456",
+    "phone": "123456",
+    "remark": "1",
+    "status": "已确认",
+    "time": "2026-07-17 22:38",
+    "update_time": "2026-07-17 22:40"
+  }
+]

@@ -1,0 +1,16 @@
+[Unit]
+Description=Lingshan AI Guide Flask Application
+After=network.target
+
+[Service]
+Type=simple
+User=lingshan
+Group=lingshan
+WorkingDirectory=/opt/lingshan-ai
+EnvironmentFile=/etc/lingshan-ai.env
+ExecStart=/opt/lingshan-ai/venv/bin/gunicorn -c /opt/lingshan-ai/deploy/gunicorn.conf.py A:app
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

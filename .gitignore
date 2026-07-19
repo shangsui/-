@@ -1,0 +1,11 @@
+.idea/
+.agents/
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+.env
+
+tmp/
+output/
+lingshan_data/tts_cache/

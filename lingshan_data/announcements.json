@@ -1,0 +1,20 @@
+[
+  {
+    "title": "星期天半价",
+    "content": "星期天半价",
+    "atype": "notice",
+    "atype_text": "📋 通知",
+    "type_color": "#1976d2",
+    "time": "2026-06-14 15:40",
+    "author": "admin"
+  },
+  {
+    "title": "暑假八折",
+    "content": "暑假期间景区所有消费八折",
+    "atype": "event",
+    "atype_text": "🎉 活动",
+    "type_color": "#c62828",
+    "time": "2026-07-10 23:16",
+    "author": "admin"
+  }
+]
